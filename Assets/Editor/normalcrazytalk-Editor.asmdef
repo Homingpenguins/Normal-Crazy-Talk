@@ -1,0 +1,10 @@
+{
+  "name": "normalcrazytalk-Editor",
+  "references": [
+    "normalcrazytalk"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}

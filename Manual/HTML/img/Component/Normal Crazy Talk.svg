@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="256"
+   height="256"
+   version="1.1"
+   id="svg9"
+   sodipodi:docname="Normal Crazy Talk.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview9"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.1835938"
+     inkscape:cx="128.31411"
+     inkscape:cy="128"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg9" />
+  <defs
+     id="defs1">
+    <path
+       id="a"
+       d="M0 0h256v256H0z" />
+  </defs>
+  <clipPath
+     id="b">
+    <use
+       xlink:href="#a"
+       overflow="visible"
+       id="use1" />
+  </clipPath>
+  <g
+     clip-path="url(#b)"
+     id="g6">
+    <path
+       fill-opacity="0"
+       d="M0 0h256v256H0V0z"
+       id="path1" />
+    <path
+       fill="#FFF"
+       d="M-4.414 0h256v255.977h-256V0z"
+       id="path2" />
+    <path
+       fill-opacity="0"
+       d="M3.736 4.249H251.58v248.4H3.736V4.249z"
+       id="path3" />
+    <path
+       fill="none"
+       stroke="#000"
+       stroke-width="2"
+       stroke-linejoin="round"
+       stroke-miterlimit="10"
+       d="M3.736 4.249H251.58v248.4H3.736V4.249z"
+       id="path4" />
+    <path
+       fill="#FFF"
+       d="M207.988 29.833c0-6.162 5.125-11.156 11.445-11.156 3.036 0 5.947 1.175 8.094 3.268 2.146 2.092 3.353 4.93 3.353 7.889 0 6.161-5.124 11.156-11.446 11.156-6.321-.001-11.446-4.996-11.446-11.157z"
+       id="path5" />
+    <path
+       fill="none"
+       stroke="#000"
+       stroke-width="2"
+       stroke-linejoin="round"
+       stroke-miterlimit="10"
+       d="M207.988 29.833c0-6.162 5.125-11.156 11.445-11.156 3.036 0 5.947 1.175 8.094 3.268 2.146 2.092 3.353 4.93 3.353 7.889 0 6.161-5.124 11.156-11.446 11.156-6.321-.001-11.446-4.996-11.446-11.157z"
+       id="path6" />
+  </g>
+  <path
+     fill="none"
+     stroke="#000"
+     stroke-width=".964"
+     stroke-miterlimit="10"
+     d="M12 14.314h159.5v229.371H12z"
+     id="path7" />
+  <path
+     fill="none"
+     stroke="#000000"
+     stroke-width="0.278736"
+     stroke-miterlimit="10"
+     d="m 195.14305,85.698878 h 42.07974 v 72.686942 h -42.07974 z"
+     id="path7-4"
+     style="stroke-width:1;stroke-dasharray:none" />
+  <g
+     aria-label="..."
+     font-size="71.798"
+     font-family="MyriadPro-Regular"
+     id="g9" />
+  <text
+     xml:space="preserve"
+     style="font-weight:bold;font-size:30.3465px;font-family:'Microsoft YaHei';-inkscape-font-specification:'Microsoft YaHei Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:1.89666;stroke-dasharray:none"
+     x="114.76301"
+     y="-171.40372"
+     id="text1"
+     transform="matrix(0.02003923,0.84323507,-1.1855702,0.01425287,0,0)"><tspan
+       sodipodi:role="line"
+       id="tspan1"
+       x="114.76301"
+       y="-171.40372"
+       style="stroke-width:1.89666">&lt;---</tspan></text>
+  <g
+     aria-label="..."
+     font-size="71.798px"
+     font-family="MyriadPro-Regular"
+     id="g9-2"
+     transform="translate(0.03448572,-0.42034825)">
+    <path
+       d="m 36.611,38.55 h -8.378 v -9.991 h 8.378 z m 26.083,0 h -8.379 v -9.991 h 8.38 z m 26.083,0 h -8.379 v -9.991 h 8.38 z"
+       id="path9" />
+  </g>
+</svg>
